@@ -1,8 +1,8 @@
 {
   "prices": {
-    "BTC": 49219
+    "BTC": 46725
   },
-  "timestamp": "2027-01-01T17:52:35.250536Z",
+  "timestamp": "2027-01-02T16:43:36.404965Z",
   "errors": [
     "MSTY: Could not fetch",
     "TSLY: Could not fetch",
